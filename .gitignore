@@ -1,0 +1,5 @@
+*.hdf5
+*.ckpt
+*.zip
+lightning_logs/
+checkpoints/

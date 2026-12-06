@@ -1,0 +1,19 @@
+{
+  "dataset_label": "channel_dropout_1_per_band_seed1501",
+  "phase": "train",
+  "seed": 1501,
+  "epochs": 40,
+  "results": {
+    "val_metrics": [
+      {
+        "val/loss": 1.2323627471923828,
+        "val/CER": 39.211341857910156,
+        "val/IER": 19.251218795776367,
+        "val/DER": 1.3070447444915771,
+        "val/SER": 18.653079986572266
+      }
+    ],
+    "test_metrics": [],
+    "best_checkpoint": "/mnt/data/processed_datasets/data_processing_rev1_20261205T174205_222050Z/channel_dropout_1_per_band_seed1501/runs/channel_dropout_1_per_band_seed1501_train_seed1501_20261205T200102_129723Z/checkpoints/epoch=37-step=4560.ckpt"
+  }
+}
