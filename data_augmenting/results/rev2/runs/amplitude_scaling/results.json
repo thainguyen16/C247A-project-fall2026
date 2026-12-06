@@ -1,0 +1,19 @@
+{
+  "dataset_label": "amplitude_scaling_095_105_mix25_seed1501",
+  "phase": "train",
+  "seed": 1501,
+  "epochs": 40,
+  "results": {
+    "val_metrics": [
+      {
+        "val/loss": 0.7335081100463867,
+        "val/CER": 22.241914749145508,
+        "val/IER": 5.892777919769287,
+        "val/DER": 1.9716438055038452,
+        "val/SER": 14.37749195098877
+      }
+    ],
+    "test_metrics": [],
+    "best_checkpoint": "/mnt/snapshot/emg2qwerty/data_augmenting/processed_datasets/data_processing_rev2_20261206T213458_577742Z/amplitude_scaling_095_105_mix25_seed1501/runs/amplitude_scaling_095_105_mix25_seed1501_train_seed1501_20261206T221008_574613Z/checkpoints/epoch=39-step=4800.ckpt"
+  }
+}

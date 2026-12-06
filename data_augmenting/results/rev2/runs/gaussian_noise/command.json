@@ -1,0 +1,14 @@
+[
+  "/home/nlquo/.venv/bin/python",
+  "-m",
+  "emg2qwerty.train",
+  "user=single_user",
+  "dataset.root=\"/mnt/snapshot/emg2qwerty/data_augmenting/processed_datasets/data_processing_rev2_20261206T213458_577742Z/gaussian_noise_local_rms001_mix25_seed1501/data\"",
+  "seed=1501",
+  "num_workers=4",
+  "trainer.accelerator=gpu",
+  "trainer.devices=1",
+  "trainer.max_epochs=40",
+  "hydra.run.dir=\"/mnt/snapshot/emg2qwerty/data_augmenting/processed_datasets/data_processing_rev2_20261206T213458_577742Z/gaussian_noise_local_rms001_mix25_seed1501/runs/gaussian_noise_local_rms001_mix25_seed1501_train_seed1501_20261206T223042_044562Z\"",
+  "+trainer.limit_test_batches=0"
+]

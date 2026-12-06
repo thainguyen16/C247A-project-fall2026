@@ -1,0 +1,27 @@
+{
+  "dataset_label": "amplitude_scaling_095_105_mix25_seed1501",
+  "phase": "test",
+  "seed": 1501,
+  "epochs": 40,
+  "results": {
+    "val_metrics": [
+      {
+        "val/loss": 0.7335081100463867,
+        "val/CER": 22.241914749145508,
+        "val/IER": 5.892777919769287,
+        "val/DER": 1.9716438055038452,
+        "val/SER": 14.37749195098877
+      }
+    ],
+    "test_metrics": [
+      {
+        "test/loss": 0.771905779838562,
+        "test/CER": 24.35703468322754,
+        "test/IER": 5.9649882316589355,
+        "test/DER": 2.312513589859009,
+        "test/SER": 16.079532623291016
+      }
+    ],
+    "best_checkpoint": ""
+  }
+}
