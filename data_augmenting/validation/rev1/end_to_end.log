@@ -1,0 +1,63 @@
+Hashing the original files read-only before export ...
+gaussian_noise_rms005 | train 1/16 | 2021-06-03-1622765527-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 2/16 | 2021-06-02-1622681518-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 3/16 | 2021-06-04-1622863166-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 4/16 | 2021-07-22-1627003020-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 5/16 | 2021-07-21-1626916256-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 6/16 | 2021-07-22-1627004019-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 7/16 | 2021-06-05-1622885888-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 8/16 | 2021-06-02-1622679967-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 9/16 | 2021-06-03-1622764398-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 10/16 | 2021-07-21-1626917264-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 11/16 | 2021-06-05-1622889105-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 12/16 | 2021-06-03-1622766673-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 13/16 | 2021-06-04-1622861066-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 14/16 | 2021-07-22-1627001995-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 15/16 | 2021-06-05-1622884635-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | train 16/16 | 2021-07-21-1626915176-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | val 1/1 | 2021-06-04-1622862148-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+gaussian_noise_rms005 | test 1/1 | 2021-06-02-1622682789-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 1/16 | 2021-06-03-1622765527-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 2/16 | 2021-06-02-1622681518-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 3/16 | 2021-06-04-1622863166-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 4/16 | 2021-07-22-1627003020-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 5/16 | 2021-07-21-1626916256-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 6/16 | 2021-07-22-1627004019-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 7/16 | 2021-06-05-1622885888-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 8/16 | 2021-06-02-1622679967-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 9/16 | 2021-06-03-1622764398-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 10/16 | 2021-07-21-1626917264-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 11/16 | 2021-06-05-1622889105-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 12/16 | 2021-06-03-1622766673-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 13/16 | 2021-06-04-1622861066-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 14/16 | 2021-07-22-1627001995-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 15/16 | 2021-06-05-1622884635-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | train 16/16 | 2021-07-21-1626915176-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | val 1/1 | 2021-06-04-1622862148-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+amplitude_scaling_090_110 | test 1/1 | 2021-06-02-1622682789-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 1/16 | 2021-06-03-1622765527-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 2/16 | 2021-06-02-1622681518-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 3/16 | 2021-06-04-1622863166-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 4/16 | 2021-07-22-1627003020-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 5/16 | 2021-07-21-1626916256-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 6/16 | 2021-07-22-1627004019-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 7/16 | 2021-06-05-1622885888-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 8/16 | 2021-06-02-1622679967-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 9/16 | 2021-06-03-1622764398-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 10/16 | 2021-07-21-1626917264-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 11/16 | 2021-06-05-1622889105-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 12/16 | 2021-06-03-1622766673-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 13/16 | 2021-06-04-1622861066-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 14/16 | 2021-07-22-1627001995-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 15/16 | 2021-06-05-1622884635-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | train 16/16 | 2021-07-21-1626915176-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | val 1/1 | 2021-06-04-1622862148-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+channel_dropout_1_per_band | test 1/1 | 2021-06-02-1622682789-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5
+Verifying that all original files are unchanged ...
+Validated datasets:
+/var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/gaussian_noise_rms005_seed1501
+/var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/amplitude_scaling_090_110_seed1501
+/var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/channel_dropout_1_per_band_seed1501
+ZIP: /var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/gaussian_noise_rms005_seed1501.zip
+ZIP: /var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/amplitude_scaling_090_110_seed1501.zip
+ZIP: /var/folders/79/fwbqh6411tq9jcc27kn8_n0h0000gn/T/rev1-e2e-e1zp7yre/exports/end_to_end_check/channel_dropout_1_per_band_seed1501.zip

@@ -1,0 +1,19 @@
+{
+  "dataset_label": "gaussian_noise_rms005_seed1501",
+  "phase": "train",
+  "seed": 1501,
+  "epochs": 40,
+  "results": {
+    "val_metrics": [
+      {
+        "val/loss": 0.7886334657669067,
+        "val/CER": 23.903411865234375,
+        "val/IER": 8.174568176269531,
+        "val/DER": 1.9051839113235474,
+        "val/SER": 13.823659896850586
+      }
+    ],
+    "test_metrics": [],
+    "best_checkpoint": "/mnt/data/processed_datasets/data_processing_rev1_20261205T174205_222050Z/gaussian_noise_rms005_seed1501/runs/gaussian_noise_rms005_seed1501_train_seed1501_20261205T204253_382313Z/checkpoints/epoch=39-step=4800.ckpt"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "variants": 3,
+  "files_per_variant": 18,
+  "real_rows_per_fixture_session": 16384,
+  "source": "temporary excerpts of all 18 actual sessions",
+  "hdf5_schema_and_labels_verified": true,
+  "validation_and_test_byte_identical": true,
+  "original_repository_loader_passed": true,
+  "zip_crc_checks_passed": true,
+  "partner_dry_run_and_hydra_composition_passed": true,
+  "native_file_sizes_and_mtimes_unchanged": true,
+  "training_executed": false,
+  "full_datasets_generated": false
+}

@@ -1,0 +1,14 @@
+[
+  "/home/nlquo/c247aproject/.venv/bin/python",
+  "-m",
+  "emg2qwerty.train",
+  "user=single_user",
+  "dataset.root=\"/mnt/data/processed_datasets/data_processing_rev1_20261205T174205_222050Z/amplitude_scaling_090_110_seed1501/data\"",
+  "seed=1501",
+  "num_workers=4",
+  "trainer.accelerator=gpu",
+  "trainer.devices=1",
+  "trainer.max_epochs=40",
+  "hydra.run.dir=\"/mnt/data/processed_datasets/data_processing_rev1_20261205T174205_222050Z/amplitude_scaling_090_110_seed1501/runs/amplitude_scaling_090_110_seed1501_train_seed1501_20261205T191904_272049Z\"",
+  "+trainer.limit_test_batches=0"
+]
