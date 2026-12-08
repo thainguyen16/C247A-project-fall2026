@@ -1,0 +1,55 @@
+{
+  "source_repository": "/Users/eshkebab/School/ECE247A/Final_Project/emg2qwerty/group_repo/C247A-project-fall2026",
+  "source_ref": "origin/augmentation-results",
+  "source_commit": "731c58737e2251284caa4bdaab29d2f319d24896",
+  "matched_training_configs_except_data_root": true,
+  "default_online_augmentations_enabled_in_all_runs": true,
+  "selection": "best validation CER checkpoint; verified against logs",
+  "held_out_testing_disabled_in_all_runs": true,
+  "export_integrity_reports_consistent": true,
+  "native_HDF5_payloads_and_model_checkpoints_not_in_group_snapshot": true,
+  "CER_and_CTC_read_from_actual_results_json": true,
+  "results": [
+    {
+      "condition": "native_baseline",
+      "validation_CER_pct": 22.241914749145508,
+      "validation_CTC_loss": 0.7280203104019165,
+      "best_epoch_index": 39,
+      "best_epoch_1based": 40,
+      "epochs": 40,
+      "seed": 1501,
+      "CER_change_pp": 0.0
+    },
+    {
+      "condition": "amplitude_scaling_090_110_seed1501",
+      "validation_CER_pct": 22.46344757080078,
+      "validation_CTC_loss": 0.7648519277572632,
+      "best_epoch_index": 38,
+      "best_epoch_1based": 39,
+      "epochs": 40,
+      "seed": 1501,
+      "CER_change_pp": 0.22153282165527344
+    },
+    {
+      "condition": "gaussian_noise_rms005_seed1501",
+      "validation_CER_pct": 23.903411865234375,
+      "validation_CTC_loss": 0.7886334657669067,
+      "best_epoch_index": 39,
+      "best_epoch_1based": 40,
+      "epochs": 40,
+      "seed": 1501,
+      "CER_change_pp": 1.6614971160888672
+    },
+    {
+      "condition": "channel_dropout_1_per_band_seed1501",
+      "validation_CER_pct": 39.211341857910156,
+      "validation_CTC_loss": 1.2323627471923828,
+      "best_epoch_index": 37,
+      "best_epoch_1based": 38,
+      "epochs": 40,
+      "seed": 1501,
+      "CER_change_pp": 16.96942710876465
+    }
+  ],
+  "scope": "Configuration/log audit; original partner GPU training not repeated locally."
+}

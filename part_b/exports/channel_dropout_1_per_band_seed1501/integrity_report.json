@@ -1,0 +1,278 @@
+{
+  "checks_passed": true,
+  "seconds": 55.33427260897588,
+  "files": {
+    "2021-06-03-1622765527-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1926629,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3853258,
+      "relative_rms_change": 0.2730238258677997,
+      "sha256": "513793398e8283af8f80fac33f39d9db71bd2346d65e7da7dec38629a87162cc",
+      "augmentation_parameters": {
+        "emg_left": [
+          1
+        ],
+        "emg_right": [
+          14
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-02-1622681518-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2177296,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 4354592,
+      "relative_rms_change": 0.28004454375785,
+      "sha256": "6f3fe01d331a9298338a2647bb64de01aa937ca855b955f8dea0906ee4d03df9",
+      "augmentation_parameters": {
+        "emg_left": [
+          12
+        ],
+        "emg_right": [
+          8
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-04-1622863166-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1790567,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3581134,
+      "relative_rms_change": 0.22860679329565023,
+      "sha256": "1e9d021024cc7361040290e214a461188f3edfdc29dc3337d5dc8fa47e991fbb",
+      "augmentation_parameters": {
+        "emg_left": [
+          8
+        ],
+        "emg_right": [
+          3
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-22-1627003020-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1817501,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3635002,
+      "relative_rms_change": 0.28734470196446527,
+      "sha256": "4e8cc43b240f40e663a48aad701e6d29ac86d7c96f0a13ad0b8fb788f63c0070",
+      "augmentation_parameters": {
+        "emg_left": [
+          13
+        ],
+        "emg_right": [
+          2
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-21-1626916256-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1815705,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3631410,
+      "relative_rms_change": 0.24979539440599854,
+      "sha256": "5e4476667f76b6aa048d620291e4558cdc82baa72b4eaf3a36c8c0bade8c391a",
+      "augmentation_parameters": {
+        "emg_left": [
+          8
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-22-1627004019-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1790654,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3581308,
+      "relative_rms_change": 0.3000363414363686,
+      "sha256": "e3e03beca961235129dfb0bf2112be6db84cb14823a7db90aedb4c17afb7db36",
+      "augmentation_parameters": {
+        "emg_left": [
+          15
+        ],
+        "emg_right": [
+          15
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-05-1622885888-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2081497,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 4162994,
+      "relative_rms_change": 0.25768959314136203,
+      "sha256": "702a4efc3340fb26b03a4f043a0d7229f770f6ba778ca505016ccda80679e571",
+      "augmentation_parameters": {
+        "emg_left": [
+          2
+        ],
+        "emg_right": [
+          15
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-02-1622679967-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2376900,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 4753800,
+      "relative_rms_change": 0.19873614806197706,
+      "sha256": "86aa35cec85f1a152b790e6416fec5f4f772b8ad73315a59e54de67929994bda",
+      "augmentation_parameters": {
+        "emg_left": [
+          3
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-03-1622764398-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1873215,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3746430,
+      "relative_rms_change": 0.19193825875672635,
+      "sha256": "8319a4b7ea61b70879bdfbee0b21f03d0edcefbe9398a7e1e28e335e3a4894a1",
+      "augmentation_parameters": {
+        "emg_left": [
+          5
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-21-1626917264-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1759523,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3519046,
+      "relative_rms_change": 0.20369425475368225,
+      "sha256": "548080cfb74a58beca09a88ba5765303d12333da2d3b955c924c14d22b01f856",
+      "augmentation_parameters": {
+        "emg_left": [
+          6
+        ],
+        "emg_right": [
+          11
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-05-1622889105-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2035536,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 4071072,
+      "relative_rms_change": 0.26873514397677606,
+      "sha256": "d259c57e323b0a529ac99eac3adcb3c50d9893f79f2cf62675d819cbd15bd343",
+      "augmentation_parameters": {
+        "emg_left": [
+          14
+        ],
+        "emg_right": [
+          9
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-03-1622766673-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1874040,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3748080,
+      "relative_rms_change": 0.27804858290405116,
+      "sha256": "b96c8c6afc511845d9dce5277e76de3815ad9e3b2203d87cdce9f4fee96306ef",
+      "augmentation_parameters": {
+        "emg_left": [
+          15
+        ],
+        "emg_right": [
+          6
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-04-1622861066-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1797829,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3595658,
+      "relative_rms_change": 0.21053000391869503,
+      "sha256": "a22fac1a479027fad56a0d7c6ebd4cdff474bd57b5385e3298f1d4527811392f",
+      "augmentation_parameters": {
+        "emg_left": [
+          6
+        ],
+        "emg_right": [
+          10
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-22-1627001995-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1745579,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3491158,
+      "relative_rms_change": 0.18281629780916936,
+      "sha256": "aca31996dbee1adadb632a4f8363f07c4bdf6defb4cc8dbb1c25cce810b5b078",
+      "augmentation_parameters": {
+        "emg_left": [
+          3
+        ],
+        "emg_right": [
+          0
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-05-1622884635-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2129575,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 4259150,
+      "relative_rms_change": 0.30365186179401893,
+      "sha256": "988af9c900b2f4104f908fcae2025413a38d215c5fe80876928a0ec126b9ba21",
+      "augmentation_parameters": {
+        "emg_left": [
+          7
+        ],
+        "emg_right": [
+          7
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-07-21-1626915176-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1745149,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 3490298,
+      "relative_rms_change": 0.27988084307349004,
+      "sha256": "873be3d0f5cadd0ee3f68df188ea98fef9c64bd1af0213ce0d630de87815058c",
+      "augmentation_parameters": {
+        "emg_left": [
+          14
+        ],
+        "emg_right": [
+          0
+        ]
+      },
+      "phase": "train"
+    },
+    "2021-06-04-1622862148-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 1699895,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 0,
+      "relative_rms_change": 0.0,
+      "sha256": "d964ab9c7b265b9cb3ccee03cb5aa26a2558cbc3ccfe1d5e9c94536637e301b2",
+      "phase": "val"
+    },
+    "2021-06-02-1622682789-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5": {
+      "rows": 2252161,
+      "metadata_and_timestamps_unchanged": true,
+      "changed_emg_values": 0,
+      "relative_rms_change": 0.0,
+      "sha256": "76b586197e65122d9a83198dc1b32d792b559499a42beb51a459d6d39cc3c32a",
+      "phase": "test"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+- user=single_user
+- checkpoint='/home/nlquo/c247aproject/emg2qwerty/logs/2026-12-01/04-57-35/checkpoints/epoch=118-step=14280.ckpt'
+- train=False
+- trainer.accelerator=gpu
+- decoder=ctc_greedy

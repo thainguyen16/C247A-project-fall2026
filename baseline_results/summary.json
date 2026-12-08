@@ -1,0 +1,26 @@
+{
+  "model": "TDS conv CTC baseline (original emg2qwerty)",
+  "epochs": 150,
+  "seed": 1501,
+  "batch_size": 32,
+  "best_epoch": 119,
+  "best_checkpoint": "checkpoints/epoch=118-step=14280.ckpt (not committed)",
+  "best_val": {
+    "loss": 0.978,
+    "CER": 18.8746,
+    "IER": 5.3611,
+    "DER": 1.6172,
+    "SER": 11.8963
+  },
+  "test": {
+    "loss": 1.1063,
+    "CER": 22.3039,
+    "IER": 5.965,
+    "DER": 1.837,
+    "SER": 14.5018
+  },
+  "source_runs": {
+    "train": "/home/nlquo/C247A_project/emg2qwerty/logs/2026-12-01/04-57-35",
+    "test_eval": "/home/nlquo/C247A_project/emg2qwerty/logs/2026-12-01/07-36-09"
+  }
+}

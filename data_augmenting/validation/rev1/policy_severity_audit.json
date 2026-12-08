@@ -1,0 +1,369 @@
+{
+  "scope": "training recordings only; source files opened read-only; no model trained",
+  "dropout_removed_signal_energy_pct": {
+    "min": 3.3421798744651015,
+    "median": 6.931125201078983,
+    "max": 9.220445317097395
+  },
+  "expected_noise_to_window_signal_rms_pct": {
+    "min": 3.7655546794049934,
+    "median": 5.095553258504356,
+    "max": 16.96610868399644
+  },
+  "sampled_windows_per_training_session": 8,
+  "noise_snr_whole_session_db": 26.020599913279625,
+  "sessions": [
+    {
+      "session": "2021-06-03-1622765527-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 7.454200949149078,
+      "dropout_channels": {
+        "emg_left": [
+          1
+        ],
+        "emg_right": [
+          14
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.11119602844498835,
+        0.05193775292040502,
+        0.05777904192226544,
+        0.045192714644709864,
+        0.061633835171889,
+        0.04269274889936109,
+        0.05024656580824518,
+        0.04673100474002735
+      ]
+    },
+    {
+      "session": "2021-06-02-1622681518-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 7.842494648854202,
+      "dropout_channels": {
+        "emg_left": [
+          12
+        ],
+        "emg_right": [
+          8
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.11118470355393997,
+        0.062247592228518944,
+        0.06330564445577015,
+        0.04585842211188788,
+        0.042112148758631916,
+        0.04103771005047178,
+        0.052165608111422644,
+        0.05202564872734318
+      ]
+    },
+    {
+      "session": "2021-06-04-1622863166-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 5.226106594092008,
+      "dropout_channels": {
+        "emg_left": [
+          8
+        ],
+        "emg_right": [
+          3
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.04144331237718522,
+        0.06016544426633629,
+        0.04392450050675617,
+        0.052637699248746846,
+        0.057207880419763296,
+        0.05892764941933917,
+        0.053230303852735576,
+        0.05716921494142249
+      ]
+    },
+    {
+      "session": "2021-07-22-1627003020-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 8.256697774704723,
+      "dropout_channels": {
+        "emg_left": [
+          13
+        ],
+        "emg_right": [
+          2
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.08408126337106622,
+        0.05466237640912709,
+        0.04800353926217345,
+        0.04962582375225802,
+        0.06220773033519122,
+        0.04797120734638608,
+        0.0507982763308381,
+        0.045835078503603126
+      ]
+    },
+    {
+      "session": "2021-07-21-1626916256-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 6.239773906644862,
+      "dropout_channels": {
+        "emg_left": [
+          8
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.07375255547867925,
+        0.06004016223520655,
+        0.060461513591192874,
+        0.05062666377717,
+        0.04582389024116052,
+        0.049322408700521125,
+        0.04932085392770758,
+        0.04867291087819171
+      ]
+    },
+    {
+      "session": "2021-07-22-1627004019-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 9.002180618252126,
+      "dropout_channels": {
+        "emg_left": [
+          15
+        ],
+        "emg_right": [
+          15
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.0862176942753944,
+        0.0494806370655241,
+        0.04646071472608699,
+        0.059272509348376565,
+        0.05994191244631594,
+        0.04870487888407311,
+        0.04081684162353493,
+        0.048522839392460194
+      ]
+    },
+    {
+      "session": "2021-06-05-1622885888-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 6.640392641336078,
+      "dropout_channels": {
+        "emg_left": [
+          2
+        ],
+        "emg_right": [
+          15
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.12865608019331726,
+        0.0508878640435206,
+        0.04383063978411642,
+        0.059687161071265774,
+        0.04320599530801462,
+        0.05456351114705186,
+        0.04708761694498485,
+        0.04910494244807793
+      ]
+    },
+    {
+      "session": "2021-06-02-1622679967-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 3.949605654651214,
+      "dropout_channels": {
+        "emg_left": [
+          3
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.08112939193511412,
+        0.05352182673824086,
+        0.04777313448660504,
+        0.06027785824101967,
+        0.04265090815043005,
+        0.05275406147405129,
+        0.04087917764382648,
+        0.046769611027350555
+      ]
+    },
+    {
+      "session": "2021-06-03-1622764398-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 3.6840295174564024,
+      "dropout_channels": {
+        "emg_left": [
+          5
+        ],
+        "emg_right": [
+          1
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.15676926851640097,
+        0.046115833959398715,
+        0.0541667581181355,
+        0.05114458407673304,
+        0.04768382454963953,
+        0.05723540002727632,
+        0.05342112496779616,
+        0.05202989896593214
+      ]
+    },
+    {
+      "session": "2021-07-21-1626917264-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 4.149134941965802,
+      "dropout_channels": {
+        "emg_left": [
+          6
+        ],
+        "emg_right": [
+          11
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.06630003112248511,
+        0.045181482733185355,
+        0.05359641249026864,
+        0.05262491791532422,
+        0.037655546794049935,
+        0.04646904894122428,
+        0.04487653975399785,
+        0.04672974787278251
+      ]
+    },
+    {
+      "session": "2021-06-05-1622889105-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 7.221857760821888,
+      "dropout_channels": {
+        "emg_left": [
+          14
+        ],
+        "emg_right": [
+          9
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.05872648021853193,
+        0.05102320112656654,
+        0.05083190286417721,
+        0.051142563028519675,
+        0.04741825056975543,
+        0.06251478000893711,
+        0.05120402699762983,
+        0.05618240011645388
+      ]
+    },
+    {
+      "session": "2021-06-03-1622766673-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 7.731101445495092,
+      "dropout_channels": {
+        "emg_left": [
+          15
+        ],
+        "emg_right": [
+          6
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.10668207366873225,
+        0.04922682618156086,
+        0.04742925523901676,
+        0.04554961579892039,
+        0.05710672289451759,
+        0.04648513200040301,
+        0.05760560735373612,
+        0.04846570768959079
+      ]
+    },
+    {
+      "session": "2021-06-04-1622861066-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 4.4322882550005795,
+      "dropout_channels": {
+        "emg_left": [
+          6
+        ],
+        "emg_right": [
+          10
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.12130696458920888,
+        0.060975362621743676,
+        0.04693160657041814,
+        0.055495593636426706,
+        0.05759077550054667,
+        0.04441741400596125,
+        0.044674542282848506,
+        0.045853632097073625
+      ]
+    },
+    {
+      "session": "2021-07-22-1627001995-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 3.3421798744651015,
+      "dropout_channels": {
+        "emg_left": [
+          3
+        ],
+        "emg_right": [
+          0
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.1264265536369378,
+        0.044358550497457114,
+        0.06380388483380936,
+        0.0484280269033588,
+        0.05425942800392896,
+        0.049066088560018456,
+        0.0548150171223646,
+        0.043227520534434814
+      ]
+    },
+    {
+      "session": "2021-06-05-1622884635-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 9.220445317097395,
+      "dropout_channels": {
+        "emg_left": [
+          7
+        ],
+        "emg_right": [
+          7
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.1696610868399644,
+        0.05227603002476686,
+        0.050760665845619016,
+        0.04588232052297483,
+        0.05740258215430858,
+        0.04596984752711804,
+        0.05777070373962968,
+        0.05013384465995184
+      ]
+    },
+    {
+      "session": "2021-07-21-1626915176-keystrokes-dca-study@1-0efbe614-9ae6-4131-9192-4398359b4f5f.hdf5",
+      "dropout_removed_signal_energy_pct": 7.833328631952778,
+      "dropout_channels": {
+        "emg_left": [
+          14
+        ],
+        "emg_right": [
+          0
+        ]
+      },
+      "expected_noise_to_window_signal_rms": [
+        0.13320505897629537,
+        0.04937887965250567,
+        0.050221737313267845,
+        0.05850229399477271,
+        0.04490355762038026,
+        0.050374909150595476,
+        0.05158406795181403,
+        0.04956165163429066
+      ]
+    }
+  ]
+}

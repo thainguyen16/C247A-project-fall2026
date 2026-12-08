@@ -1,0 +1,4 @@
+processed_datasets/
+__pycache__/
+.pytest_cache/
+*.partial.hdf5
